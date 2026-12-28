@@ -8,3 +8,4 @@ nasa_dbt/dbt_packages/
 nasa_dbt/logs/
 nasa_dbt/.user.yml
 dbt.log
+airflow/dags/nasa_smoke_dag.py
