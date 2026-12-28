@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: nasa_raw
+    schema: raw
+    tables:
+      - name: exoplanet_pscomppars
+      - name: exoplanet_toi
+      - name: neows_feed
+      - name: neows_lookup

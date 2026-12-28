@@ -1,0 +1,64 @@
+version: 2
+
+models:
+  - name: fct_neo_close_approaches
+    description: >
+      Таблица фактов событий сближения астероидов с небесными телами.
+      Зерно: одна строка = одно сближение конкретного астероида с конкретным
+      небесным телом в конкретный момент времени
+      (asteroid_id, epoch_date_close_approach, orbiting_body).
+      Объединяет события из Lookup (основной источник) и Feed (дополнительный
+      источник земных сближений) с дедупликацией.
+    columns:
+      - name: close_approach_key
+        description: Уникальный суррогатный ключ события (MD5 от asteroid_id, epoch_date_close_approach и orbiting_body).
+        data_tests:
+          - not_null
+          - unique
+
+      - name: asteroid_key
+        description: Внешний суррогатный ключ астероида из dim_neo_asteroid.
+        data_tests:
+          - relationships:
+              to: ref('dim_neo_asteroid')
+              field: asteroid_key
+
+      - name: asteroid_id
+        description: Идентификатор астероида из NASA NeoWs.
+        data_tests:
+          - not_null
+
+      - name: epoch_date_close_approach
+        description: Время сближения в формате Unix timestamp (миллисекунды).
+        data_tests:
+          - not_null
+
+      - name: close_approach_at_utc
+        description: Дата и время сближения в часовом поясе UTC.
+
+      - name: orbiting_body
+        description: Небесное тело, относительно которого произошло сближение (Earth, Venus, Mars и др.).
+        data_tests:
+          - not_null
+
+      - name: miss_distance_km
+        description: Минимальное расстояние сближения в километрах.
+
+      - name: miss_distance_au
+        description: Минимальное расстояние сближения в астрономических единицах.
+
+      - name: relative_velocity_km_s
+        description: Относительная скорость сближения в километрах в секунду.
+
+      - name: relative_velocity_km_h
+        description: Относительная скорость сближения в километрах в час.
+
+      - name: source_name
+        description: Источник записи — lookup или feed.
+        data_tests:
+          - not_null
+          - accepted_values:
+              values: ['feed', 'lookup']
+
+      - name: loaded_at
+        description: Время загрузки исходной записи в слой RAW.

@@ -1,0 +1,44 @@
+version: 2
+
+models:
+  - name: dim_neo_asteroid
+    description: >
+      Таблица измерения околоземных астероидов (NEO).
+      Зерно: одна строка = один астероид (актуальный срез без SCD Type 2,
+      источник — stg_neows_feed, дедупликация по asteroid_id).
+    columns:
+      - name: asteroid_key
+        description: Суррогатный первичный ключ астероида (MD5 от asteroid_id).
+        data_tests:
+          - not_null
+          - unique
+
+      - name: asteroid_id
+        description: Уникальный идентификатор астероида из NASA NeoWs.
+        data_tests:
+          - not_null
+          - unique
+
+      - name: asteroid_name
+        description: Название или обозначение астероида.
+
+      - name: absolute_magnitude_h
+        description: Абсолютная звёздная величина астероида (параметр H).
+
+      - name: is_potentially_hazardous_earth
+        description: >
+          Признак потенциальной опасности для Земли по данным источника Feed
+          (в Lookup/других телах этот флаг не используется).
+        data_tests:
+          - not_null
+
+      - name: is_sentry_object
+        description: Признак присутствия объекта в системе мониторинга Sentry.
+        data_tests:
+          - not_null
+
+      - name: estimated_diameter_min_m
+        description: Минимальный оценённый диаметр астероида в метрах.
+
+      - name: estimated_diameter_max_m
+        description: Максимальный оценённый диаметр астероида в метрах.

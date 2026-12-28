@@ -3,3 +3,8 @@
 __pycache__/
 *.pyc
 .idea/
+nasa_dbt/target/
+nasa_dbt/dbt_packages/
+nasa_dbt/logs/
+nasa_dbt/.user.yml
+dbt.log

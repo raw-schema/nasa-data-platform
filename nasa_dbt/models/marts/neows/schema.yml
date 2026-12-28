@@ -1,0 +1,113 @@
+version: 2
+
+models:
+  - name: mart_neo_close_approach_summary
+    description: >
+      Сводная витрина по небесным телам (orbiting_body) поверх core-моделей NeoWs.
+      Учитывает асимметрию источников: feed даёт в основном Earth, lookup — остальные тела.
+    columns:
+      - name: orbiting_body
+        description: Небесное тело, вокруг которого фиксируется сближение (зерно витрины).
+        tests:
+          - unique
+          - not_null
+
+      - name: total_approaches
+        description: Общее число сближений с телом.
+        tests:
+          - not_null
+
+      - name: unique_asteroids
+        description: Количество уникальных астероидов (asteroid_id) с хотя бы одним сближением.
+        tests:
+          - not_null
+
+      - name: feed_approaches
+        description: Число сближений, пришедших из источника feed.
+        tests:
+          - not_null
+
+      - name: lookup_approaches
+        description: Число сближений, пришедших из источника lookup.
+        tests:
+          - not_null
+
+      - name: avg_distance_km
+        description: Среднее минимальное расстояние сближения в километрах.
+
+      - name: min_distance_km
+        description: Минимальное зафиксированное расстояние сближения в километрах.
+
+      - name: avg_velocity_km_s
+        description: Средняя относительная скорость сближения в км/с.
+
+      - name: avg_absolute_magnitude
+        description: >
+          Средняя абсолютная звёздная величина (H) по уникальным астероидам тела,
+          чтобы частые объекты не перетягивали среднее.
+
+  - name: mart_neo_asteroid_summary
+    description: >
+      Витрина-сводка по уникальным астероидам (зерно: 1 строка = 1 asteroid_key)
+      с агрегатами по сближениям из fct_neo_close_approaches.
+    columns:
+      - name: asteroid_key
+        description: Суррогатный ключ астероида (зерно витрины).
+        tests:
+          - unique
+          - not_null
+
+      - name: asteroid_id
+        description: Бизнес-ID астероида из NeoWs.
+        tests:
+          - not_null
+
+      - name: asteroid_name
+        description: Название или обозначение астероида.
+
+      - name: absolute_magnitude_h
+        description: Абсолютная звёздная величина (H).
+
+      - name: estimated_diameter_min_m
+        description: Минимальный расчётный диаметр в метрах.
+
+      - name: estimated_diameter_max_m
+        description: Максимальный расчётный диаметр в метрах.
+
+      - name: is_potentially_hazardous_earth
+        description: Признак потенциальной опасности для Земли.
+
+      - name: is_sentry_object
+        description: Признак объекта в системе мониторинга Sentry.
+
+      - name: total_approaches
+        description: Общее число сближений с объектом.
+        tests:
+          - not_null
+
+      - name: feed_approaches
+        description: Число сближений из источника feed.
+        tests:
+          - not_null
+
+      - name: lookup_approaches
+        description: Число сближений из источника lookup.
+        tests:
+          - not_null
+
+      - name: orbiting_bodies_count
+        description: Число уникальных небесных тел, с которыми зафиксированы сближения.
+        tests:
+          - not_null
+
+      - name: first_approach_at_utc
+        description: Дата и время первого сближения в UTC.
+
+      - name: last_approach_at_utc
+        description: Дата и время последнего сближения в UTC.
+
+      - name: min_earth_distance_km
+        description: Минимальная дистанция сближения с Землёй в км.
+
+      - name: max_relative_velocity_km_s
+        description: Максимальная относительная скорость сближения в км/с.
