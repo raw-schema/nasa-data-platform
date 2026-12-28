@@ -1,0 +1,27 @@
+[
+    {
+        "key_id": "tables_schemas",
+        "from_column": "schema_name",
+        "target_column": "schema_name"
+    },
+    {
+        "key_id": "columns_tables",
+        "from_column": "table_name",
+        "target_column": "table_name"
+    },
+    {
+        "key_id": "keys_tables1",
+        "from_column": "from_table",
+        "target_column": "table_name"
+    },
+    {
+        "key_id": "keys_tables2",
+        "from_column": "target_table",
+        "target_column": "table_name"
+    },
+    {
+        "key_id": "key_columns_keys",
+        "from_column": "key_id",
+        "target_column": "key_id"
+    }
+]

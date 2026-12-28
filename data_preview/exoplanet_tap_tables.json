@@ -1,0 +1,370 @@
+[
+    {
+        "schema_name": "exo_tap",
+        "table_name": "spectra",
+        "table_type": "table",
+        "utype": null,
+        "description": "Atmospheric Spectroscopy",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "TD",
+        "table_type": "table",
+        "utype": null,
+        "description": "Transit Detection Table",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "superwasptimeseries",
+        "table_type": "table",
+        "utype": null,
+        "description": "SuperWASP",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "kelttimeseries",
+        "table_type": "table",
+        "utype": null,
+        "description": "KELT",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "DI_STARS_EXEP",
+        "table_type": "table",
+        "utype": null,
+        "description": "HWO ExEp Precursor Science Stars",
+        "table_index": 0
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "stellarhosts",
+        "table_type": "table",
+        "utype": null,
+        "description": "Stellar Hosts",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "nexolist",
+        "table_type": "table",
+        "utype": null,
+        "description": "NExoList (NASA Exoplanet Archive Atmospheric Observation List)",
+        "table_index": 99
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "pscomppars",
+        "table_type": "table",
+        "utype": null,
+        "description": "PSCOMPPARS",
+        "table_index": 99
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "transitspec",
+        "table_type": "table",
+        "utype": null,
+        "description": "Transit Spectroscopy",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "emissionspec",
+        "table_type": "table",
+        "utype": null,
+        "description": "Emission Spectroscopy",
+        "table_index": 3
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "table_name": "TAP_SCHEMA.schemas",
+        "table_type": "table",
+        "utype": null,
+        "description": "Available schemas at PROJECT",
+        "table_index": 99
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "table_name": "TAP_SCHEMA.tables",
+        "table_type": "table",
+        "utype": null,
+        "description": "Available tables at PROJECT",
+        "table_index": 99
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "table_name": "TAP_SCHEMA.columns",
+        "table_type": "table",
+        "utype": null,
+        "description": "Available columns at PROJECT",
+        "table_index": 99
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "table_name": "TAP_SCHEMA.keys",
+        "table_type": "table",
+        "utype": null,
+        "description": "Available keys at PROJECT",
+        "table_index": 99
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "table_name": "TAP_SCHEMA.key_columns",
+        "table_type": "table",
+        "utype": null,
+        "description": "Available key columns at PROJECT",
+        "table_index": 99
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "ps",
+        "table_type": "table",
+        "utype": null,
+        "description": "Planetary Systems",
+        "table_index": 1
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "keplernames",
+        "table_type": "table",
+        "utype": null,
+        "description": "Kepler Names",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "k2names",
+        "table_type": "table",
+        "utype": null,
+        "description": "K2 Names",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "toi",
+        "table_type": "table",
+        "utype": null,
+        "description": "TESS Project Candidates",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "CUMULATIVE",
+        "table_type": "table",
+        "utype": null,
+        "description": "Cumulative KOI Delivery",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q6_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q6 KOI Delivery",
+        "table_index": 4
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q8_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q8 KOI Delivery",
+        "table_index": 5
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q12_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q12 KOI Delivery",
+        "table_index": 6
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q16_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q16 KOI Delivery",
+        "table_index": 7
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR24_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR24 KOI Delivery",
+        "table_index": 8
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR25_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR25 KOI Delivery",
+        "table_index": 9
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR25_SUP_KOI",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR25 Supplemental KOI Delivery",
+        "table_index": 10
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q12_TCE",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q12 TCE Delivery",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q16_TCE",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q16 TCE Delivery",
+        "table_index": 4
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR24_TCE",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR24 TCE Delivery",
+        "table_index": 5
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR25_TCE",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR25 TCE Delivery",
+        "table_index": 6
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "stellarhosts",
+        "table_type": "table",
+        "utype": null,
+        "description": "Stellar Hosts",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "pandora",
+        "table_type": "table",
+        "utype": null,
+        "description": "Pandora Mission",
+        "table_index": 99
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "ukirttimeseries",
+        "table_type": "table",
+        "utype": null,
+        "description": "UKIRT",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "ml",
+        "table_type": "table",
+        "utype": null,
+        "description": "Microlensing Planets",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "object_aliases",
+        "table_type": "table",
+        "utype": null,
+        "description": "Object Aliases",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "k2pandc",
+        "table_type": "table",
+        "utype": null,
+        "description": "K2 Planets and Candidates",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "K2TARGETS",
+        "table_type": "table",
+        "utype": null,
+        "description": "K2 Stellar Targets",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "KEPLERTIMESERIES",
+        "table_type": "table",
+        "utype": null,
+        "description": "Kepler Time Series",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "KEPLERSTELLAR",
+        "table_type": "table",
+        "utype": null,
+        "description": "Kepler Stellar Delivery",
+        "table_index": 3
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q12_KS",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q12 Kepler Stellar Delivery",
+        "table_index": 4
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q16_KS",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q16 Kepler Stellar Delivery",
+        "table_index": 5
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR24_KS",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR24 Kepler Stellar Delivery",
+        "table_index": 6
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR25_KS",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR25 Kepler Stellar Delivery",
+        "table_index": 7
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "Q1_Q17_DR25_SUP_KS",
+        "table_type": "table",
+        "utype": null,
+        "description": "Q1-Q17 DR25 Supplemental Kepler Stellar Delivery",
+        "table_index": 8
+    },
+    {
+        "schema_name": "exo_tap",
+        "table_name": "observations",
+        "table_type": "table",
+        "utype": null,
+        "description": "OBSERVATIONS table",
+        "table_index": 99
+    }
+]

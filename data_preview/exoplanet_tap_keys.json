@@ -1,0 +1,37 @@
+[
+    {
+        "key_id": "tables_schemas",
+        "from_table": "TAP_SCHEMA.tables",
+        "target_table": "TAP_SCHEMA.schemas",
+        "description": null,
+        "utype": null
+    },
+    {
+        "key_id": "columns_tables",
+        "from_table": "TAP_SCHEMA.columns",
+        "target_table": "TAP_SCHEMA.tables",
+        "description": null,
+        "utype": null
+    },
+    {
+        "key_id": "keys_tables1",
+        "from_table": "TAP_SCHEMA.keys",
+        "target_table": "TAP_SCHEMA.tables",
+        "description": null,
+        "utype": null
+    },
+    {
+        "key_id": "keys_tables2",
+        "from_table": "TAP_SCHEMA.keys",
+        "target_table": "TAP_SCHEMA.tables",
+        "description": null,
+        "utype": null
+    },
+    {
+        "key_id": "key_columns_keys",
+        "from_table": "TAP_SCHEMA.key_columns",
+        "target_table": "TAP_SCHEMA.keys",
+        "description": null,
+        "utype": null
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "schema_name": "exo_tap",
+        "description": "Exoplanet Archive searchable catalogs",
+        "utype": null,
+        "schema_index": 0
+    },
+    {
+        "schema_name": "TAP_SCHEMA",
+        "description": "Exoplanet Archive TAP_SCHEMA",
+        "utype": null,
+        "schema_index": 1
+    }
+]
